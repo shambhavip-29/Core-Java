@@ -1,0 +1,13 @@
+The Map technically is NOT part of CF hierarchy as it doesn't extend Collection interface.
+
+The Map shows almost same behavior as that of other collections i.e. No limit on size, No limit on data type, in built Methods.
+
+The Map contains Key-Value pairs.
+
+Map implementations:
+HashMap -> Random order
+LinkedHashMap -> Insertion order
+TreeMap -> Sorted order
+
+Map methods:
+put, get, remove, getOrDefault, replace, containsKey, containsValue, keyset, values, entrySet, size, clear

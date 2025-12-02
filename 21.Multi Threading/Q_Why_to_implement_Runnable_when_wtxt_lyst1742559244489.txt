@@ -1,0 +1,20 @@
+Q. Why to implement Runnable when we can extend Thread class?
+A. If we want to achieve threading mechanism in already child class, then we can not extends Thread class but we can implement Runnable interface.
+For example:
+class Car {
+
+}
+
+class Swift extends Car implements Runnable {
+
+}
+
+The name of thread is a logical meaningful name given to that sub process according to the task it is performing.
+
+As "name" is private variable of Thread class, it can not be accessed directly. It must be accessed using getter and setter methods only.
+
+The priority of thread is the importance of the thread. The minimum is 1, maximum is 10 and normal is 5. By default every thread gets priority as 5.
+
+The JVM doesn't prioritize the threads according to their priorities.
+
+The daemon thread can not be destroyed, it remains in the memory forever. By default every thread is not daemon. In order to make a thread as daemon, we call it setDaemon() method.

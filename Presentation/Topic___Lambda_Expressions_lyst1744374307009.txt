@@ -1,0 +1,151 @@
+Topic :  Lambda Expressions :
+Presented by : Pratik Sunil Patil  and  Shivam Thorat.
+Guided By : Abhijeet Ronghe Sir.
+
+  
+1] What is Lambda Expressions ? 
+->a]  Lambda is Anonymous Function :
+	* No Name
+ 	* No Modifier
+	* No Return Type
+  b]  Lambda Expression is a way to provide clear and concise syntax for writing anonymous methods/functions.
+
+2] When is Lambda Expression introduced ? 
+->  Lambda expressions in Java were introduced in Java 8.
+
+3] When we use it ? 
+-> a] When we want to write concise and clear code for small, one-off functions.
+   b] When we need to implement functional interfaces (interfaces with a single abstract method).
+   c] When we want to pass behavior as arguments to methods.
+   d] When we are working with the Stream API.
+   e] When we want to eliminate boilerplate code that would otherwise require anonymous classes.
+
+4] How we use it ?
+5] Syntax of Lambda Expression ?
+-> A lambda expression consists of :
+    a] Parameters: The input values for the lambda expression (similar to parameters in methods).
+    b] Arrow Token (->): This separates the parameters from the body of the lambda expression.
+    c] Body: The code or expression that is executed when the lambda is invoked.
+	 
+	(parameters) -> expression or block of code.
+
+
+6] Examples.
+->    A] By using Normal way (by creating an extra class):
+		public interface Greetings {
+			public void Greet();
+		}
+
+		public class Child implements Greetings{
+			public void Greet() {
+				System.out.println("Hello Everyone !");
+			}	
+
+		}
+
+		public class Demo {
+			public static void main(String[] args) {
+				Greetings gt = new Child();
+				gt.Greet();
+			}
+		}
+
+
+	B] By using an anonymous inner class : 
+
+            	public interface Greetings {
+			public void Greet();
+		}
+		
+		public class Demo {
+			public static void main(String[] args) {
+				Greetings gt = new Child() {
+					public void Greet() {
+						System.out.println("Hii Everyone !");
+					}
+				};
+				gt.Greet();
+			}
+		}
+
+
+	C] By using Lambda Function : 
+	   1} Lambda with no parameter : 
+		public interface Greetings {
+			public void Greet();
+		}
+		public class Demo {
+			public static void main(String[] args) {
+				Greetings gt = () -> System.out.println("Good Evening !");
+				gt.Greet();
+			}
+		}
+
+	   2} Lambda with One parameter :
+		public interface FunInterface {
+			public int square(int a);
+		}
+		public class Demo {
+			public static void main(String[] args) {
+				FunInterface s = (int a) -> {
+					return a*a;
+				};
+				System.out.println(s.square(10));
+			}
+		}
+
+	   3} Lambda with multiple parameters :
+		public interface Addition {
+			public int add(int a, int b);
+		}
+		public class Demo {
+			public static void main(String[] args) {
+				Addition ad = (int x, int y) -> {
+					return x+y;
+				};
+				System.out.println(ad.add(345, 876));
+			}
+		}
+
+	   4} Lambda with multiple LOC : 
+		public interface Greetings {
+			public void Greet();
+		}
+		public class Demo {
+			public static void main(String[] args) {
+				Greetings gt = () -> {
+					System.out.println("Good Morning");
+					System.out.println("Good Afternoon");
+					System.out.println("Good Evening");
+				System.out.println("Good Night");
+				};
+				gt.Greet();
+			}
+		}
+	   
+	   5} Lambda with Runnable interface :
+		public class Demo {
+			public static void main(String[] args) {
+				Runnable rn = () -> System.out.println("The thread is runnig");
+		
+				Thread t = new Thread(rn);
+				t.start();
+			}
+		}
+
+
+7] what are the advantages of the lambda expression ? 
+-> 1. Reduce Loc(Line Of Code). 
+   2. Make code reusable.
+   3. Passing function as argument work as functional programing. 
+   4. Use to call API very efficiently.
+   5. To write more readable and maintainable code.
+
+
+*  Bullet Points  *
+1] Lambda Expression can only be used for Functional Interface.
+2] If the body of Lambda expression contain only one statement then curly braces are optional.
+3] Java Compiler also inter the type of variable passed in arguments, hence type is optional.
+4] Lambda Expression is used to implement functional interface in very simple and short manner.
+5] Anonymous Inner Class also do same but lot more code we needed to write here. 
+6] We can have different implementation of method inline here.

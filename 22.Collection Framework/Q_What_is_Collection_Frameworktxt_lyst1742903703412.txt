@@ -1,0 +1,36 @@
+Q. What is Collection Framework?
+A. The Collection Framework is the Collection of multiple in-built interfaces and classes.
+
+Q. Why to use Collection Framework?
+Q. Collection Framework Vs Arrays
+Q. Advantages of Collection Framework
+A. No limitation on size, No limitation on data type, multiple in-built powerful methods: reduction in LOC and code becomes readable.
+
+Q. When to use Collection Framework?
+A. If we need to store multiple values of different types and with no limit on size then we must go for Collection Framework.
+
+Q. What is Collection Framework Hierarchy?
+A. Iterable interface -> Collection interface -> Set, Queue, List, Map
+
+Set - No duplicates
+Queue - FCFS
+List - Random storage
+Map - Key Value pairs
+
+The Set is in-built interface in Java.
+
+Set implementations:
+HashSet: Random order
+LinkedHashSet: Insertion order
+TreeSet: Sorted order
+SmallSet: Only 2 elements
+
+Set methods: add, remove, clear, size, contains
+
+Tasks:
+
+1. WAP to create set of friends.
+2. WAP to remove Aniket from your friend circle if present.
+3. WAP to check if Neha is your friend or not.
+4. WAP to unfriend all of your friends.
+5. WAP to print no of friends.

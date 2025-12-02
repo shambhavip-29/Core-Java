@@ -1,0 +1,26 @@
+Allowed Combinations:
+try catch
+try finally
+try catch finally
+try catch catch catch
+try catch catch catch finally
+
+Combinations that are NOT allowed:
+try
+catch
+finally
+catch finally
+catch catch catch finally
+try try try catch
+try catch finally finally finally
+
+Q. What is Exception Hierarchy?
+A. Throwable class -> Exception class -> hundreds of child classes
+
+Tasks:
+
+1. WAP to accept 10 numbers and save them in an array. Accept index from the user and print the array element at that index. Handle the appropriate exceptions.
+
+2. WAP to accept 2 numbers and the operation from the user. If the operation is "add" then print addition of 2 numbers. Handle the input mismatch exception.
+
+3. WAP to accept name of friend. Accept index from the user and print the character at that index. Handle the appropriate exceptions.

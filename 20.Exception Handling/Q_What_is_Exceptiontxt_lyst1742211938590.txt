@@ -1,0 +1,52 @@
+Q. What is Exception?
+A. The Exception is unwanted situation that crashes the program.
+
+Q. What is Exception Handling?
+A. To handle the unwanted situation to reduce the effect of the exception on the program.
+
+Keywords involved in Exception Handling:
+try catch finally throw throws
+
+Application 1:
+try
+		{
+			String str = "Java";
+			System.out.println(str.charAt(2));
+		}
+		catch (Exception e)
+		{
+			System.out.println("Something went wrong. Please try again later!");
+		}
+
+Application 2:
+try
+		{
+			Scanner sc = new Scanner(System.in);
+			System.out.println("Enter number: ");
+			int n = sc.nextInt();
+			System.out.println("Square = " + n * n);
+		}
+		catch (Exception e) {
+			System.out.println("Input mis-matched!");
+		}
+
+Application 3:
+try
+		{
+			System.out.println(25 / 0);
+		}
+		catch (Exception e) {
+			System.out.println("Error!");
+		}
+
+try block: Risky code
+catch block: Plan B code
+finally block: By default executing code
+
+try block: Trek
+catch block: Water park
+finally block: Returning home
+
+Types of Exception:
+1. Compile time / Checked Exception
+2. Runtime / Unchecked Exception

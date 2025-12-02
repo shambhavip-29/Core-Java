@@ -1,0 +1,16 @@
+Functional interfaces
+Java time API
+Lambda expressions
+Optional class
+Method references
+Stream API
+Default and static methods in interfaces
+forEach
+Default methods
+Iterable interface
+Streams
+Comparable and Comparator
+Stream filter
+StringJoiner
+Type annotations
+Collector

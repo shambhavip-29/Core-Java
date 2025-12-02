@@ -1,0 +1,13 @@
+List methods: add, add by index, remove by index, remove by object, contains, size, clear, get, set, indexOf, lastIndexOf, isEmpty, clone
+
+Tasks:
+
+Create class Employee with following variables in it:
+id, name, address, age, gender, email, designation, exp, salary
+Create array list of employees with at least 10 employees in it.
+
+1. Print name of all employees who lives outside Pune.
+2. Print email of all fresher with their salary and designation.
+3. Print address of all male managers.
+4. Print age of all developers.
+5. Print salary of female testers.

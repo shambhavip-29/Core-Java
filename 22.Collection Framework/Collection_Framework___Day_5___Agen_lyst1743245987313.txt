@@ -1,0 +1,3 @@
+Collection Framework - Day 5 - Agenda:
+
+JBK Test -> On Demand Test -> Batch1227-CF

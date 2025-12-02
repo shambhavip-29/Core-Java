@@ -1,0 +1,31 @@
+Q. What is thread?
+A. The thread is a small part of some big process.
+We can also call a thread as sub-process.
+
+Q. Why to use threads or What is the need of Thread?
+A. To save the time.
+
+Q. What is Simultaneous/Parallel/concurrent execution?
+A. Many threads working at the same time; not waiting for each other to finish.
+
+The Thread is in built class in Java.
+
+The Runnable is in built interface in Java.
+
+To make our class as thread we must extend Thread class.
+
+The Runnable is functional interface i.e. it contains only one abstract method in it.
+
+The Thread class has implemented Runnable interface hence the Thread class has overridden the run() method in it.
+
+Runnable -> Thread -> YourClass is example of Multi-level inheritance.
+
+Whenever we create a thread, we must override run method in it and assign some task to it.
+
+Thread Life Cycle:
+
+1. Create/New/Initialize
+2. Ready to run/Runnable
+3. Running/Active/Live/Processing/Executing
+4. Waiting/Paused/Blocked/Suspended/Sleeping/Inactive
+5. Destroy/Terminate/Kill

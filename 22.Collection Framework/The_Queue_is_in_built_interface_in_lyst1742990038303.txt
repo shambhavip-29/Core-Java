@@ -1,0 +1,30 @@
+The Queue is in built interface in Java.
+The Queue works in FCFS manner.
+The Queue can maintain duplicates elements.
+
+ConcurrentLinkedQueue:
+This queue orders elements FCFS.
+The 1st element is the head of the queue.
+The last element is the tail of the queue.
+The elements are added from the back and removed from the front.
+
+ArrayDeque:
+It means Doubly Ended Queue which means the insertion and extraction can take place from front and back.
+
+Methods in Queue interface:
+add
+addFirst
+addLast
+offer
+offerFirst
+offerLast
+remove
+removeFirst
+removeLast
+poll
+pollFirst
+pollLast
+removeFirstOccurence
+removeLastOccurence
+element
+peek

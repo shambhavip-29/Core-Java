@@ -1,0 +1,51 @@
+Q. What is a Functional Interface?
+A. A Functional Interface in Java is an interface that contains only one abstract method. These interfaces are used for Lambda Expressions and Method References in Java.
+
+Q. Can we create our own Functional Interface?
+A. Yes! We can create custom functional interfaces. We just need to use the @FunctionalInterface annotation to ensure that it has only one abstract method.
+
+Q. Example of a Functional Interface.
+A. Java provides many built-in functional interfaces like Runnable, Callable, Comparable, Predicate, Consumer, Supplier, Function, etc.
+@FunctionalInterface
+public interface Hello {
+	
+	public void sayHello();
+
+}
+
+class Greeting implements Hello {
+	
+    public void sayHello() {
+        System.out.println("Hello, Functional Interface!");
+        
+    }
+}
+
+public class Main {
+
+	public static void main(String[] args) {
+		
+		Hello h = new Greeting();
+		h.sayHello();
+		
+	}
+}
+
+Output:
+Hello, Functional Interface!
+
+Q. Why do we use Functional Interfaces?
+A. 1) Functional interfaces allow us to write cleaner and shorter code.
+2) Java supports functional programming using functional interfaces.
+3) Functional interfaces work efficiently with JVM optimizations.
+
+Q. When do we use Functional Interfaces?
+A. 1) When we need to pass behavior as an argument (like in streams and collections).
+2) When using multi-threading, such as with the Runnable interface.
+3) When handling events, such as clicking a button in a user interface.
+4) When using streams and higher-order functions like map(), filter(), and forEach().
+
+
+
+
+
