@@ -1,0 +1,19 @@
+Tasks:
+
+1. Create a class Traveler with 5 methods in it. All methods have same name as travel(). The way the traveler travels is different. Call any method of your choice in main() method.
+
+2. Write Office and Employee class. Employee class has attendance() method in it. The attendance can be marked in 3 ways. By biometric, by punch card and by manually signing the register. Create 3 objects of Employee class in Office class and call 1 method by 1 object.
+
+3. Create Bookmyshow class with bookTicket method in it. The method has 4 versions as follows:
+A. bookTicket() -> books 1 ticket of Silver class
+B. bookTicket(5) -> books 5 ticket of Silver class
+C. bookTicket(4, "Platinum") -> books 4 tickets of Platinum class
+D. bookTicket("Gold") -> books 1 ticket of Gold class
+
+4. Create class Mother with cook method in it. Create Daughter class and override cook method in it. Mother used to cook healthy food on stove. The daughter cooks junk food in oven.
+
+5. Write Soldier class with war method in it. Create SoldierNX class and override war method in it. Soldier used to fight the war with swords and SoldierNX fights the war by guns.
+
+6. Write Grandpa class with tradition method in it. Create Son class and override tradition method in it. Grandpa used to wake up early, worship and work hard. Son wakes up late, take breakfast and leaves for office.
+
+7. Write Ganesh class with exercise method in it. Create child class Manish and override exercise method in it. Ganesh used to do heavy weight lifting and Manish does Yoga.

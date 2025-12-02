@@ -1,0 +1,9 @@
+Practice Test - Batch 1227 - SAS - 13th Mar 2025
+
+JBK Test -> On Demand Test -> Batch 1227 - SAS
+Test Name -> "Batch 1227 - SAS"
+Duration -> 90 minutes
+Questions -> 60 Technical MCQ
+Topics: String Array Serialization
+
+Good luck! :)
