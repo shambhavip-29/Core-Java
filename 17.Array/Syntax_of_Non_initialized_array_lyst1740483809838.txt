@@ -1,0 +1,20 @@
+Syntax of Non-initialized array: 
+dataType nameOfArray[] = new dataType[SIZE];
+
+Example of Non-initialized array: 
+int numbers[] = new int[10];
+
+When we know the values we go for the initialized array.
+But when we do not know the values but we know how many values will be there, we go for the non-initialized array.
+
+Tasks:
+
+1. WAP to accept 5 numbers and check if 1st and last array element is equal.
+
+2. WAP to accept 3 numbers and print the table of each array element.
+
+3. WAP to accept names of 5 friends and print them in reverse order.
+
+4. WAP to accept 10 symbols from the user and check if $ is present in array or not.
+
+5. WAP to accept 5 numbers from the user and calculate average of all unit place digits of every array element.

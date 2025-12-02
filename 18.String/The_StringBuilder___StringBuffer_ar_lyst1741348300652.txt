@@ -1,0 +1,32 @@
+The StringBuilder & StringBuffer are in built classes in Java.
+
+Q. Even if we have String class, why StringBuilder class & StringBuffer class were created?
+A. The String is immutable but if we want to make string mutable then we use StringBuilder class or StringBuffer class.
+
+Immutability -> Use String class
+Mutability -> Use StringBuilder/StringBuffer class
+
+String class -> Immutable
+StringBuffer class -> Mutable, slow but thread safe
+StringBuilder class -> Mutable, fast but risky
+
+Difference between StringBuffer and StringBuilder:
+
+Diff1. All methods in StringBuffer class are synchronized.
+All methods in StringBuilder class are non-synchronized.
+Note: 
+synchronized = one by one
+non-synchronized = all at same time
+
+Diff2: StringBuffer is slower in execution whereas StringBuilder is faster in execution.
+
+Diff3: StringBuffer is thread safe in execution whereas StringBuilder is thread unsafe in execution.
+
+Practice:
+
+Explore following Methods in StringBuilder and StringBuffer class:
+1. append
+2. insert
+3. delete
+4. deleteCharAt
+5. settlength

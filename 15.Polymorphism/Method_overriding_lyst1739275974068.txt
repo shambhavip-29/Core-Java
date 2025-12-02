@@ -1,0 +1,34 @@
+Method overriding:
+overriding = replacing old by new
+Method overriding = replacing old definition by new definition
+Example:
+Parent class : greet() -> Pranam
+Child class : greet() -> Namaste
+
+Application of Method overriding:
+Whenever we need to modify the original functionality to new one. we must override the existing methods.
+
+Bullet points:
+
+1. We must have inheritance in picture in order to override a method.
+
+2. The methods with same name and same parameters in inherited classes are called overridden.
+
+3. The final method can not be overridden.
+
+4. The final method can be overloaded.
+
+5. The constructor overriding is NOT possible.
+
+Method overloading Vs Method overriding:
+
+1. synonyms
+2. name
+3. parameters
+4. inheritance
+5. Constructor
+6. final keyword
+7. @Override annotation
+8. super keyword
+
+The parent can hold reference of child. It means, we can call the constructor of child class to create child's object but we store it in parent. It is called as "Dynamic Dispatch".

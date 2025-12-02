@@ -1,0 +1,20 @@
+Q. What is behavior of Constructor in Inherited classes?
+A. While calling constructor of any class the control goes in the constructor of it's parent class and then reaches constructor of the child/respective class. This behavior is observed in all types of inheritance.
+
+super keyword :
+1. The super keyword is used to chain the constructor.
+2. With the use of super keyword, we can redirect to different constructors of parent class.
+3. In case of constructor chaining using super keyword, use of super keyword must be at first line in the constructor.
+
+final keyword = to freeze
+
+The final keyword can be used with class, methods and variables.
+final variable -> becomes constant
+final class -> stops inheritance
+final method -> can not be overridden
+
+Tasks:
+
+1. Create Fruit class with some variables and methods. Create 2 sub class from Fruit as SeededFruit and SeedlessFruit. Create 1 object of SeededFruit and SeedlessFruit. Assign values and print them. Use Scanner class and getter and setter methods at appropriate places.
+
+2. Create Animal class and create 2 child classes as Wild and Pet. All 3 classes must have some variables and methods. Create 1 object for lion & 1 object for cat. Assign values and print them. Use Scanner class and getter and setter methods at appropriate places.

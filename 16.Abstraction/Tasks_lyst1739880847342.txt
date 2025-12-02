@@ -1,0 +1,7 @@
+Tasks:
+
+1. Create Employee Person and Manager. Manager is child of both Employee and Person. Take appropriate methods and variables in E P and M. Create object of Manager, assign values and print the information.
+
+2. Write a sample code to prove the behavior of variables in an interface.
+
+3. Create Family structure of yourself. Treat you parents and grand parents as your parent class. Take appropriate variables and methods in all of them. Create an object for yourself. Assign the values and print them.

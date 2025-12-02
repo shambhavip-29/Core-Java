@@ -1,0 +1,98 @@
+The Nested if else is typically used in case of nested questions.
+
+If we write "ANY" version of if else inside "ANY" other version of if else, it becomes nested if else. Hence we can NOT write a fixed syntax of this version.
+
+//Nested if else example
+int num = 9;
+	
+if(num != 0)
+{
+	if(num > 0)
+		System.out.println("Positive");
+	else
+		System.out.println("Negative");
+}
+else
+{
+	System.out.println("Zero");
+}
+
+Example 2:
+if(a == 9)
+		{
+			if(a == 9)
+			{
+				System.out.println("Apple");
+			}
+			else if(a == 9)
+			{
+				System.out.println("Ball");
+			}
+			else
+			{
+				System.out.println("Cat");
+			}
+		}
+		else
+		{
+			if(a == 9)
+			{
+				System.out.println("Dog");
+			}
+		}
+
+We use logical operators to join multiple conditions.
+
+Example 1:
+int a = 24;
+		
+		if(a >= 1 && a <= 9)
+		{
+			System.out.println("Single digit");
+		}
+		else
+		{
+			System.out.println("NOT single digit");
+		}
+
+Example 2:
+boolean mom = false;
+		boolean dad = false;
+		
+		if(mom || dad)
+		{
+			System.out.println("Parent's meeting will be done");
+		}
+		else
+		{
+			System.out.println("Parent's meeting will NOT be done");
+		}
+
+Example 3:
+char ch = 'Y';
+		
+		if(ch=='A'||ch=='E'||ch=='I'||ch=='O'||ch=='U')
+		{
+			System.out.println("Vowel");
+		}
+		else
+		{
+			System.out.println("Consonant");
+		}
+
+Tasks:
+1. WAP to decide the grade according to the marks obtained.
+0-55 = failed
+56-60 = pass
+61-75 = first class
+75+ = distinction
+
+2. WAP to check if number is valid or not.
+Valid number = unit place digit & ten's place digit are same.
+Invalid number = unit place digit & ten's place digit are NOT same.
+
+3. WAP to check if the number is single digit or not.
+
+4. WAP to check if the symbol is alphabet or not.
+
+5. WAP to check if the symbol is digit or not.

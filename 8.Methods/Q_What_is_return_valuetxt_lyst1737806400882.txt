@@ -1,0 +1,28 @@
+Q. What is return value?
+A. The value which is returned by the method after processing.
+
+Q. What is return type?
+A. The type of value which is returned by the method after processing.
+
+Q. When to return a value?
+A. If we want to send the processed value further for another process then the method returns a value.
+
+Bullet points:
+
+1. The parameters and return value are totally independent.
+
+2. The method can return only single value.
+
+3. The return statement must be last statement in the method. As the code written after return statement is unreachable.
+
+4. If method is returning some value then we can collect it in a variable.
+
+5. We can call a method inside another method but we can NOT define a method into another method.
+
+Tasks:
+
+1. WAM to return number in word.
+2. WAM to return status of a number i.e. positive negative or zero.
+3. WAM to return average of 5 numbers.
+4. WAM to return ASCII value of a symbol.
+5. WAM to return 1 if number is prime, 0 otherwise.

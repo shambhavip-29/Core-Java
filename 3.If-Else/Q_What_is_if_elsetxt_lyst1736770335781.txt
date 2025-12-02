@@ -1,0 +1,203 @@
+Q. What is if else?
+A. The "if-else" is "Conditional Statement". It is also known as "Decision Making Statement" or "Flow Control Statement".
+
+Q. Why to use it?
+A. To check the condition and decide what path to follow/take.
+
+The versions of if else:
+
+1. if
+2. if-else
+3. if-else ladder
+4. nested if-else
+5. if-else with multiple conditions
+
+Syntax of if:
+if(condition)
+{
+
+}
+
+Example:
+		int num = 9;
+
+		if(num != 0)
+		{
+			System.out.println("Hi!");
+		}
+
+Syntax of if-else:
+if(condition)
+{
+
+}
+else
+{
+
+}
+
+Example:
+		int num = 9;
+
+		if(num <= 10)
+		{
+			System.out.println("Hi!");
+		}
+		else
+		{
+			System.out.println("Hello!");
+		}
+
+
+Syntax of if-else ladder:
+
+if(condition1)
+{
+
+}
+else if(condition2)
+{
+
+}
+else if(condition3)
+{
+
+}
+else
+{
+
+}
+
+Example:
+char ch = 'B';
+
+		if(ch == 'A')
+		{
+			System.out.println("Apple");
+		}
+		else if(ch == 'B')
+		{
+			System.out.println("Ball");
+		}
+		else if(ch == 'C')
+		{
+			System.out.println("Cat");
+		}
+		else
+		{
+			System.out.println("Java");
+		}
+
+Sample Examples:
+Q. WAP to check if the number is positive or negative.
+Solution:
+		int n = -7;
+
+		if(n > 0)
+		{
+			System.out.println("Positive");
+		}
+		else
+		{
+			System.out.println("Negative");
+		}
+
+Q. WAP to find area of circle. If area is greater than 100 then print "Big circle"; print "Small circle" otherwise.
+Solution:
+float r = 1.693F;
+		float area = 3.1416F * r * r;
+		
+		if(area >= 100.0F)
+		{
+			System.out.println("Area is " + area + ". It's a Big circle!");
+		}
+		else
+		{
+			System.out.println("Area is " + area + ". It's a Small circle!");
+		}
+
+Q. WAP to check if the number is positive negative or zero.
+Solution:
+int n = 0;
+
+		if(n == 0)
+		{
+			System.out.println("Zero");
+		}
+		else if(n > 0)
+		{
+			System.out.println("Positive");
+		}
+		else
+		{
+			System.out.println("Negative");
+		}
+
+Q. WAP to check if the number is completely divisible by 5 or not.
+Solution:
+int num = 45;
+
+		if(num%5 == 0)
+		{
+			System.out.println("Completely divisible by 5");
+		}
+		else
+		{
+			System.out.println("Not completely divisible by 5");
+		}
+
+Q. WAP to check if the number is even or odd.
+Solution:
+int num = 0;
+
+		if(num%2 == 0)
+		{
+			System.out.println("Even");
+		}
+		else
+		{
+			System.out.println("Odd");
+		}
+
+
+Q. WAP to check if the number ios even or odd or zero.
+Solution:
+int num = 15;
+
+		if(num == 0)
+		{
+			System.out.println("Zero");
+		}
+		else if(num%2 == 0)
+		{
+			System.out.println("Even");
+		}
+		else
+		{
+			System.out.println("Odd");
+		}
+
+Bullet points:
+1. We can write n no of LOC in if block and else block.
+
+2. We should NOT add a semicolon after if condition.
+
+3. We should NOT add any condition in front of else. If we need to add the condition then else should have if and then condition.
+
+4. In case of single line of code, the brackets are optional.
+
+5. The else part is optional.
+
+Tasks:
+
+1. WAP to check if the room is chilled or not. Chilled: temp is below 20.
+
+2. WAP to check if 2 numbers are equal or not.
+
+3. WAP to check if the character is valid or not. Valid character is 'R'.
+
+4. WAP to print "Login successful" if password is 1234; print "Login Failed" otherwise.
+
+5. WAP to find maximum of 2 numbers.
+
+6. WAP to find minimum of 2 numbers.

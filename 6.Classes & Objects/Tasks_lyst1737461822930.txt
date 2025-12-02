@@ -1,0 +1,11 @@
+Tasks:
+
+1. Create Bird class with a few variables in it and create its 5 objects in Jungle class.
+
+2. Create Animal class with a few variables in it and create its 5 objects in Forest class.
+
+3. Create Pet class with a few variables in it and create its 2 objects in Home class.
+
+4. Create Relative class with a few variables in it and create its 5 objects in Family class.
+
+5. Create Food class with a few variables in it and create its 5 objects in Hotel class.

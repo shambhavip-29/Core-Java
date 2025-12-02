@@ -1,0 +1,32 @@
+String Methods explored:
+
+length
+concat
+toUpperCase
+toLowerCase
+charAt
+startsWith
+endsWith
+codePointAt
+contains
+equals
+equalsIgnoreCase
+indexOf
+lastIndexOf
+repeat
+replace
+substring
+split
+trim
+
+Tasks:
+
+1. WAP to accept the name of the user and print the name character by character.
+
+2. WAP to accept email id of the user and count the number of characters in it.
+
+3. WAP to accept the first name middle name and the surname of the user and print the name with initials.
+
+4. WAP to accept the password from the user and print its report as no of consonants, no of vowels no of digits and no of special symbols.
+
+5. WAP to accept the name of the fruit and check if it is Mango or not.

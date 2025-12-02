@@ -1,0 +1,110 @@
+Q. What is loop?
+A. The loop is iterative statement which repeats some line of code n times.
+
+Q. When to use the loop?
+A. Whenever we need to execute some block of code n times.
+
+Q. Why to use the loop?
+A. To reduce LOC
+
+Q. How to use the loop?
+A. Syntax flow and usage
+
+Syntax of for loop:
+
+	for(initialization; condition; updates)
+	{
+
+	}
+
+Example of for loop:
+	
+	for (int i = 1; i <= 5; i++)
+	{
+		System.out.println(i);
+	}
+
+Q. WAP to print a to z on the screen.
+Answer:
+for (char ch = 'A'; ch <= 'Z'; ch++)
+		{
+			System.out.println(ch);
+		}
+
+Q. WAP to print table of a number.
+Answer:
+	int n = 17;
+		
+	for (int i = 1; i <= 10; i++) {
+		System.out.println(n*i);
+	}
+
+Q. WAP to find factorial of a number.
+Factorial of 7 is 7 * 6 * 5 * 4 * 3 * 2 * 1.
+Answer:
+
+	int n = 7;
+		int fact = 1;
+		
+		for (int i = 1; i <= n; i++) {
+			fact = fact * i;
+		}
+
+		System.out.println(fact);
+
+Q. WAP to add all odd numbers between 7 to 17.
+Answer:
+	int a = 7, b = 17, sum = 0;
+		
+	for (int i = a; i <= b; i++)
+		if(i%2==1)
+			sum+=i;
+	
+	System.out.println(sum);
+
+OR
+
+int a = 7;
+		int b = 17;
+		int sum = 0;
+		
+		for (int i = a; i <= b; i++)
+		{
+			if(i%2==1)
+				sum = sum + i;
+		}
+
+
+Q. WAP to find average of all even numbers between 4 to 19.
+Answer:
+int a = 4;
+		int b = 19;
+		int sum = 0;
+		int count = 0;
+		float avg;
+		
+		for (int i = a; i <= b; i++)
+		{
+			if(i%2 == 0)
+			{
+				sum = sum + i;
+				count++;
+			}
+		}
+
+Type casting:
+
+1. Internal/Implicit - by system
+2. External/Explicit - by developer
+
+Tasks:
+
+1. WAP to count number of vowels between D and R
+
+2. WAP to print unit place digits of all numbers between 24 to 37.
+
+3. WAP to add ten's place digits of all odd numbers between 45 to 53.
+
+4. WAP to print all numbers in words from 3 to 9.
+
+5. WAP to print all symbols whose ascii value is in between 1 to 25.

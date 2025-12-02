@@ -1,0 +1,59 @@
+Q. What is Method?
+A. The method is block of code which is defined once and called/used multiple times.
+
+Q. Why to use them?
+A. To reduce LOC
+
+Q. When to use them?
+A. When we need perform some task repeatedly at DIFFERENT place in your code.
+
+Q. What is Method Definition?
+A. To define or to tell the method what to do when it is called.
+
+Q. What is Method Call?
+A. To actually use the method.
+
+The parameter is input to the method without which the method can NOT perform the assigned task.
+
+Types of methods:
+1. parameterized methods
+2. non-parameterized methods
+
+In case of calling parameterized method, the call MUST MATCH the following in definition:
+
+1. No of parameters
+2. Data type of parameters
+3. Sequence of parameters
+
+Syntax of Method definition:
+
+accessSpecifier keywords returnType nameOfMethod(parameters)
+{
+	n no of LOC
+}
+
+Note:
+accessSpecifier specifies/mentions/tells who can access
+There are total 4 access specifiers in Java.
+public
+private
+protected
+default
+
+IMP NOTE: Printing on console and returning are DIFFERENT! 
+
+Example of Method Definition:
+	public void printHi() {
+		System.out.println("Hi!");
+	}
+	
+	public void greetUser(String name) {
+		System.out.println("Hello, " + name);
+	}
+
+Syntax of Method call:
+	objectName.nameOfMethod();
+
+Example of Method call:
+	c.printHi();
+	c.greetUser("Shubham");

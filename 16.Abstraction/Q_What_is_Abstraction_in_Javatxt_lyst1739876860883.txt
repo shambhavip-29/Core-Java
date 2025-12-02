@@ -1,0 +1,42 @@
+Q. What is Abstraction in Java?
+A. defining only known things and leave the rest/unknown.
+
+Abstract method: The methods with NO definitions only declaration.
+Abstract = Incomplete
+Example:
+WAM to calculate area of circle.
+public void area() {
+	SOP(PI * r * r);
+}
+
+WAM to calculate area of triangle.
+public void area() {
+	SOP(1/2 * b * h);
+}
+
+WAM to calculate area of rectangle.
+public void area() {
+	SOP(l * b);
+}
+
+WAM to calculate area of shape.
+public void area();
+
+Syntax of interface:
+accessSpecifier interface <interface name> {
+
+}
+
+Example of interface:
+public interface Car {
+	
+}
+
+Bullet points:
+
+Interface IS NOT A CLASS.
+The interface is collection of variables and abstract methods.
+The class is collection of variables and methods.
+The interface being incomplete, we can not create object of it.
+The variables in an interface are by default public static and final.
+We can achieve Multiple inheritance using interfaces.

@@ -1,0 +1,91 @@
+Increment = Increase
+The Increment operator increases the value of variable by one.
+The Increment operator looks like ++
+
+Decrement = Decrease
+The Decrement operator decreases the value of variable by one.
+The Decrement operator looks like --
+
+pre = before = prior
+post = after = later
+
+Pre Increment -> ++m
+Post Increment -> m++
+
+Pre Decrement -> --m
+Post Decrement -> m--
+
+The Logical operator thinks logically.
+The Logical operator are mainly used to join the conditions.
+
+The Logical AND looks like &&. We use && when we need all conditions to be true.
+
+Truth table of && is:
+true true -> true
+true false -> false
+false true -> false
+false false-> false
+
+For example:
+	boolean frontTyre = false;
+	boolean rearTyre = false;
+	boolean canRide = frontTyre && rearTyre;
+	System.out.println(canRide);
+
+	System.out.println(true && true);//true
+	System.out.println(true && false);//false
+	System.out.println(false && true);//false
+	System.out.println(false && false);//false
+
+Logical OR looks like ||. We use || when we need AT LEAST ONE conditions to be true.
+
+Truth table of || is:
+true true -> true
+true false -> true
+false true -> true
+false false-> false
+
+For example:
+	boolean mom = true;
+	boolean dad = false;
+	boolean parentsMeet = mom || dad;
+	System.out.println(parentsMeet);
+
+	
+	System.out.println(true || true);//true
+	System.out.println(true || false);//true
+	System.out.println(false || true);//true
+	System.out.println(false || false);//false
+
+The Logical XOR looks like ^. We use ^ when we need differing inputs.
+
+Truth table of ^ is:
+true true -> false
+true false -> true
+false true -> true
+false false-> false
+
+For example:
+	
+	System.out.println(true ^ true);
+	System.out.println(true ^ false);
+	System.out.println(false ^ true);
+	System.out.println(false ^ false);
+
+The Logical NOT looks like !. We need ONLY ONE input for this operator. This operator is typically used to toggle the input. This operator makes a condition sound logical.
+
+Truth table of ! is:
+true -> false
+false -> true
+
+For example:
+	System.out.println(!true);//false
+	System.out.println(!false);//true
+
+The Bitwise operator works bit by bit.
+
+Bitwise AND looks like &
+Bitwise OR looks like |
+Bitwise Negation looks like ~
+Bitwise Left shift looks like <<
+Bitwise Right shift looks like >>

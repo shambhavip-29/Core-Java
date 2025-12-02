@@ -1,0 +1,65 @@
+Q. What is Array?
+A. The array is combination of similar type of data in contagious memory locations.
+
+Q. What is the need of array OR why to use array?
+A. To reduce the memory traversal
+
+Q. When to use array?
+A. Whenever we need to store multiple values of similar type, we must go for arrays.
+
+Types of arrays:
+A1. According to dimensions, 1D, 2D, 3D, ..... , Multi-D
+A2. According to the values, Initialized and Non-Initialized
+
+The initialized array is the array which has been Initialized with the values.
+
+The non-initialized array is the array which has NOT been initialized with the values.
+
+Syntax of initialized array:
+
+dataType nameOfArray[] = {value1, value2, .... , valueN};
+OR
+dataType[] nameOfArray = {value1, value2, .... , valueN};
+
+Example of initialized array:
+
+int numbers[] = {23, 12, 5, 78, 108};
+int[] num = {23, 12, 5, 78, 108};
+
+Note:
+A. index / offset / position starts with 0
+Length starts with 1
+
+B. i and numbers[i] are different.
+i is the index but numbers[i] is the value at that index.
+
+Examples 1:
+String students[] = {"Sagar", "Vivek", "Richa", "Neha", "Rohan"};
+		
+		for (int i = 0; i < students.length; i++) {
+			System.out.println(students[i]);
+		}
+
+Example 2:
+int numbers[] = {10, 12, 100, 105, 110, 15, 21, 51, 73, 91};
+		
+		for (int i = 0; i < numbers.length; i++) {
+			System.out.println(numbers[i]%10);
+		}
+
+Example 3:
+int numbers[] = {10, 12, 100, 105, 110, 15, 21, 51, 73, 91};
+		
+		for (int i = 0; i < numbers.length; i++) {
+			
+			if(numbers[i]%2 == 0)
+				System.out.println(numbers[i]);
+		}
+
+Tasks:
+
+1. WAP to count all even numbers in an array.
+2. WAP to add all odd numbers in an array.
+3. WAP to calculate average of all numbers in an array.
+4. WAP to print only special symbols from the array.
+5. WAP to find minimum and maximum number of array.

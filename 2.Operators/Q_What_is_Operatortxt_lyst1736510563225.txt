@@ -1,0 +1,61 @@
+Q. What is Operator?
+A. The operator is a symbol that performs some specific task or action on the variables or values.
+
+Q. What is Operation?
+A. The task or action that is being done on variables or values.
+
+Q. What is Operand?
+A. The variable or value on which the operator operates.
+
+Q. What are types of operators in Java?
+A. In case we consider, type of operation, the operators are classified as Arithmetic, Relational, Assignment, Logical Incr, Decr, Bitwise, Misc etc. But in case, we are considering no of operands, then the operators are classified as Unary, Binary and Turnery.
+
+Dr Pankaj is performing heart surgery on Mr. Kamal
+Operator = Dr Pankaj
+Operation = Heart Surgery
+Operand = Mr. Kamal
+
+5 + 7
+Operator = +
+Operation = Addition
+Operand = 5 and 7
+
+Arithmetic operators perform basic mathematical operations.
+
++ performs addition
+- performs subtraction
+* performs multiplication
+/ performs division and gives quotient
+% performs division and gives remainder
+
+The Relational operators are also called as Comparison operators.
+
+The Relational Operators always return true or false value.
+
+The Relational Operators are majorly used in writing the conditions.
+
+Note: The condition is ANY programming 
+statement/expression which returns 
+true or false value.
+
+< is less than
+<= is less than or equal to
+> is greater than
+>= is greater than or equal to
+== is equal equal to.
+This operator checks the equality of 2 values/variables.
+
+!= is not equal to
+This operator checks the inequality of 2 values/variables.
+
+The Assignment Operator assigns the value to a variable.
+The Assignment Operators ALWAYS work from Right To Left.
+
+=
++=
+-=
+*=
+/=
+%=
+<<=
+>>=

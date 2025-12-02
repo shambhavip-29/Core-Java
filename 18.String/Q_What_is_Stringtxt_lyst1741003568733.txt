@@ -1,0 +1,28 @@
+Q. What is String?
+A. The String is collection/sequence of n characters.
+The String is non-primitive data type. The String is in-built class in Java.
+
+String Pool OR String Constant Pool OR SCP:
+It is a type of memory dedicated to store only string values.
+
+Q. When to use Strings?
+A. When we need to store the values in words like name, address, gender and email ids. 
+
+Q. Why to use Strings?
+A. To store the sequence of characters/symbols
+
+Q. How to use Strings?
+A. With and without new keyword
+
+Strings are immutable
+immutable = permanent = unchangeable = constant
+
+String methods:
+
+length
+concat
+toUpperCase
+toLowerCase
+charAt
+startsWith
+endsWith

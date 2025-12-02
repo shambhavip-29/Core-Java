@@ -1,0 +1,24 @@
+Pre-requisites:
+variables, data types, NC, operators,
+if else switch case and for loop
+
+Task list:
+Write a program to check if a given number is positive, negative, or zero using if-else statements.
+
+Create a program to print the first 10 natural numbers using a for loop.
+
+Write a Java program to find the largest of two numbers using if-else conditions.
+
+Develop a program to print "Even" for even numbers and "Odd" for odd numbers from 1 to 20 using a for loop and if-else.
+
+Write a program to display a menu with options (1 for Hello, 2 for Goodbye) and print the corresponding message using a switch case.
+
+Create a program to calculate the sum of all numbers from 1 to 50 using a for loop.
+
+Write a program to check if a given character is a vowel or a consonant using if-else.
+
+Develop a program to count the numbers divisible by 5 from 1 to 100 using a for loop.
+
+Write a program to find the grade of a student based on their marks using if-else (e.g., >=90: A, >=75: B, etc.).
+
+Create a program to display the day of the week (1 for Monday, 2 for Tuesday, etc.) using a switch case.

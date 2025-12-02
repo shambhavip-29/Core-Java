@@ -1,0 +1,18 @@
+The Scanner is in-built class in Java from java.util package.
+The main purpose of Scanner class is to accept input from the user.
+
+Q1. Do we need input from the user?
+If yes, We will create object of Scanner class.
+
+Q2. How many inputs do we need from the user?
+A. How many methods we need to call.
+
+Q3. Which type of input do we need from the user?
+A. Which method to call.
+
+Scanner s = new Scanner(System.in);
+		
+		System.out.println("Enter radius: ");
+		float r = s.nextFloat();
+
+		System.out.println("Area = " + (3.14F * r * r));

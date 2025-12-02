@@ -1,0 +1,5 @@
+Tasks:
+
+1. Serialize 4 objects of Animal class into single file and read them one by one.
+
+2. Serialize and de-serialize 1 object of Bird, Animal and Tree class each into single file and read them one by one.

@@ -1,0 +1,56 @@
+Q. WAP to accept 10 numbers from the user and print only prime array elements.
+Solution:
+import java.util.Scanner;
+
+public class Office {
+
+	public static void main(String[] args) {
+		
+		int n[] = new int[10];
+		Scanner s = new Scanner(System.in);
+		
+		for (int i = 0; i < n.length; i++) {
+			System.out.println("Enter number: ");
+			n[i] = s.nextInt();
+		}
+		
+		for (int i = 0; i < n.length; i++)
+			if(checkPrime(n[i]))
+				System.out.println(n[i]);
+	}
+
+	public static boolean checkPrime(int num) {
+		
+		for (int i = 2; i < num; i++)
+			if(num%i == 0)
+				return false;
+		
+		return true;
+	}
+}
+
+Tasks: 
+
+A. Create array of Car where class Car look like:
+public class Car {
+	public String name, color;
+	public float price, mileage;
+}
+
+1. Print name of the most expensive car.
+2. Print name of the car with highest mileage.
+3. Print all black colored cars.
+
+B. Create array of Employee as:
+public class Employee {
+	public String name, designation;
+	public int salary, experience;
+	public String email;
+	public long phone;
+}
+
+1. Print name of all freshers.
+2. Print email ids of all managers.
+3. Print phone number of highly paid employee.
+4. Print all information of Sumit.
+5. Print all information of all employees.

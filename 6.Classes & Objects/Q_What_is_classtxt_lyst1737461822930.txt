@@ -1,0 +1,43 @@
+Q. What is class?
+A. The class is a category or a type.
+A. The class is collection of variables and methods.
+
+Q. Why to create class?
+A. To describe a particular category.
+
+Q. When to create a class?
+A. When we need to represent multiple things of same category.
+
+Q. How to create a class?
+A. accessSpecifier class nameOfClass {
+
+   }
+For example:
+	public class Car {
+	
+	}
+
+Q. What is object?
+A. The object is instance/copy/replica of class.
+
+Q. Why/When to create object?
+A. To represent a real world entity
+
+Q. How to create object?
+A. className objName = new className();
+For example:
+	Car c1 = new Car();
+
+Bullet points:
+We can create n no of classes in the project.
+We can create n no of objects from a class.
+
+One class : One file
+Name of class = name of file
+
+We must access variables of the object using a dot operator.
+
+In order to execute a class we must have main() method in it.
+
+If we don't have main() method in a class then we can use that class but we can NOT run that class.
+

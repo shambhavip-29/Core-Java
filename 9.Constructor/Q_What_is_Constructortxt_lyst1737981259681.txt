@@ -1,0 +1,65 @@
+Q. What is Constructor?
+A. The one who creates objects from the class is called as Constructor.
+A. The Constructor is SPECIAL method which has same name as that of class name and no return type; not even void.
+class = Original document
+object = Photocopy
+Constructor = Xerox Machine
+
+Q. Why to use it?
+A. To create objects & initialize instance variables.
+
+Syntax:
+accessSpecifier className()
+{
+
+}
+
+Types of Constructors:
+1. Parameterized
+2. Non-Parameterized
+3. Default
+
+Bullet points:
+
+1. The default constructor is provided if we have no constructors defined in our class.
+
+2. The default constructor never has parameters.
+
+3. There should be a matching constructor while creating object.
+
+4. We can define multiple constructors in a class provided every constructor must have different signature.
+
+5. We can chain a constructor using this keyword.
+
+6. While chaining a constructor, calling another constructor must be the 1st line.
+
+7. If instance variable and parameter has same name, then we can use "this" keyword for resolving the ambiguity issue.
+
+8. If we provide return type to constructor then it will become method.
+
+Tasks:
+
+1. Create Bird class with name, color and food as variables. Create 4 constructors if Bird class. Create object of Bird using each constructor.
+
+2. Write Movie class with name and rating as variables. Create parameterized constructor of Movie class and also write show method to display the values. Create 5 objects and print info.
+
+Armstrong number:
+public String armstrong(int n) {
+		int cnt = 0, copy = n; double sum = 0;
+		while(n != 0) {
+			cnt++;
+			n = n/10;
+		}
+		n = copy;
+		while(copy  != 0) {
+			sum = sum + Math.pow(copy%10, cnt);
+			copy = copy/10;
+		}
+		return (n == sum) ? "Armstrong" : "NOT Armstrong";
+	}
+	
+	public static void main(String[] args) {
+		Home h = new Home();
+		System.out.println(h.armstrong(153));
+		System.out.println(h.armstrong(125));
+	}

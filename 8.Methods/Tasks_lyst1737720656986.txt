@@ -1,0 +1,12 @@
+Tasks:
+
+1. WAM to check if number is prime or not.
+2. WAM to check if number is Armstrong or not.
+3. WAM to check if number is palindrome or not.
+4. WAM to print reverse of a number.
+5. WAM to find factorial of a number.
+6. WAM to print table of a number.
+7. WAM to print ASCII value of a symbol.
+8. WAM to perform all mathematical operations on given 2 numbers.
+9. WAM to find average of 5 numbers.
+10. WAM to convert dollar into INR.

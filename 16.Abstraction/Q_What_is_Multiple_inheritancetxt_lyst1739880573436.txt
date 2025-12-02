@@ -1,0 +1,34 @@
+Q. What is multiple inheritance?
+A. Many parents and one child
+
+Q. Why multiple inheritance is not allowed?
+A. Ambiguity problem
+
+Q. How to achieve multiple inheritance using interfaces?
+A. We can extend a class and implement another interface so as to have 2 parents for a class.
+
+The Variables in interface are "BY DEFAULT" public static & final.
+
+Q. What are the differences between interface and class?
+1. methods
+2. variables
+3. syntax
+4. constructor
+5. extends & implements
+6. Multiple inheritance
+
+Bullet points:
+
+1. The interface can NOT be declared as final.
+2. The interface must have a child class.
+3. The interface is incomplete and hence it can not be instantiated.
+
+class extends class OKAY
+interface extends interface OKAY
+class implements interface OKAY
+interface extends class NOT ALLOWED
+interface implements class NOT ALLOWED
+
+Homework:
+1. Marker interface OR Tagged interface
+2. Functional interface

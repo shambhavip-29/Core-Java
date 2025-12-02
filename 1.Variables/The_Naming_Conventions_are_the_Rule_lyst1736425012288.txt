@@ -1,0 +1,45 @@
+The Naming Conventions are the Rules to follow while naming the variable.
+
+1. Any combination of a-z, A-Z, 0-9, _ and $
+2. Digit should NOT start a variable name.
+3. Keywords should NOT be a variable name.
+4. Variable name must be logically meaningful.
+
+Data Types = Type of data
+There are 2 basic categories of data types in Java.
+
+1. Primitive: Basic and fixed 8 Primitive
+2. Non-Primitive: Combination of Primitive
+
+Primitive: Basic and fixed 8 Primitive data types
+byte, short, int and long -> Complete and whole number
+float and double -> Decimal point
+boolean -> true or false
+char -> ONLY ONE symbol
+
+Non-Primitive: Combination of Primitive:
+Array, String, Class, Objects, Enum, Collections etc
+
+byte -> -128 to 127
+short -> -32768 to 32767
+int -> -2147483648 to 2147483647
+long -> -9223372036854775808 to 9223372036854775807
+
+float -> 1.4E-45 to 3.4028235E38
+double -> 4.9E-324 to 1.7976931348623157E308
+
+How many inputs we need? -> No of Variables
+What type of data are we expecting? -> Data type of variable
+What can be maximum value of the variable? -> Precise selection of respective data type
+
+For example:
+		byte age = 25;
+		short noOfTrees = 5000;
+		int noOfEmployees = 50000;
+		long phone = 9384758633L;
+		float radius = 534645.32436445F;
+		double microns = 356465634423524365.2341234243563563423414;
+		boolean answer = true;
+		char symbol = '$';
+
+		String name = "Abhishek";

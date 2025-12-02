@@ -1,0 +1,78 @@
+Q. What is method?
+A. The method is block of code which is defined once and called/used multiple times.
+
+Q. Why to use methods?
+A. To reduce lines of code.
+
+Q. When to use methods?
+A. When we need to execute same logic repeatedly.
+
+Note:
+To repeat some lines of code in your program at SAME place repeatedly, we must use loops.
+
+Whereas, to repeat some lines of code in your program at DIFFERENT place repeatedly, we must use methods.
+
+Q. What is Method Definition?
+A. To define or implement the logic once.
+
+Q. What is Method Call?
+A. Using/Calling the method.
+
+Q. What are the types of methods?
+A. parameterized & non-parameterized
+
+Syntax of Method Definition:
+
+accessSpecifier keywords returnType nameOfMethod(parameters)
+{
+
+}
+Note: To Print and to return are different things!
+Example of Method Definition:
+	public void printHi() {
+		System.out.println("Hi!");
+	}
+	
+	public void sayHello() {
+		System.out.println("Hello!");
+	}
+	
+	public void askHowAreYou() {
+		System.out.println("How are you?");
+	}
+
+Syntax of Method Call:
+	objectName.nameOfMethod();
+
+Example of Method call:
+	
+	Dog d = new Dog();
+	
+	d.askHowAreYou();
+	d.sayHello();
+	d.printHi();
+
+Q. What is parameters?
+A. The input to the method without which the method can not perform the allocated task.
+
+The parameters are optional.
+
+In case of parameterized method, following thing must match ALWAYS.
+
+1. No of parameters
+2. Data type of parameters
+3. Sequence of parameters
+
+Examples of parameterized methods:
+
+public void square(int num) {
+		System.out.println(num * num);
+	}
+	
+	public void info(String name, int age) {
+		System.out.println(name + " is " + age + " yrs old.");
+	}
+
+public void area(float r) {
+		System.out.println(3.14F * r * r);
+	}

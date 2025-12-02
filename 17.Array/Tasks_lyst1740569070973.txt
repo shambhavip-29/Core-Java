@@ -1,0 +1,9 @@
+Tasks:
+
+1. WAP to accept 10 numbers from the user and create its copy in another array in reverse order.
+
+2. WAP to accept 10 numbers from the user and print only those array elements whose square is also present in the array.
+
+3. WAP to accept 10 numbers from the user and print only prime array elements.
+
+4. WAP to accept 10 numbers from the user and print frequency of 4 in it.

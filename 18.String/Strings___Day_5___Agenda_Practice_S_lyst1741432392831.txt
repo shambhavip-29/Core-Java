@@ -1,0 +1,23 @@
+Strings - Day 5 - Agenda: Practice Session
+
+Tasks:
+
+1. WAP to delete all the vowels from the name of the user.
+
+2. WAP for the following:
+input = I love India
+output = India love I
+
+input = I am Java developer
+output = developer Java am I
+
+3. WAP to accept password of the user and replace all digits and special symbols with #.
+
+4. WAP to accept email id of the user and print the domain name only.
+For example:
+input = rohan@outlook.com
+output = outlook
+input = shreya@yahoo.co.in
+output = yahoo
+
+5. WAP to generate OTP of length 6 which contains alphabets, digits and special symbol.

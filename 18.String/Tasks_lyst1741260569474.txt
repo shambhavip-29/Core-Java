@@ -1,0 +1,8 @@
+Tasks:
+
+1. WAP to check whether the strings is anagram or not.
+2. WAP to check whether the string is palindrome or not.
+3. WAP to check whether the string is made up of all vowels or not.
+4. WAP to add all the digits in the string.
+5. WAP to print only special symbols from the String.
+6. WAP to accept names of 5 fruits, save it in the array of Strings and print only those fruit names which has "n" or "p" in it.
